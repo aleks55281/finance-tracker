@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<div>Авторизация</div>
+<form method="POST" action="/regcompleted" id="loginForm">
+  <div>
+    <label for="nickname">Введите ваш ник:</label><br>
+    <input type="text" id="nickname" name="login">
+  </div>
+  <div><label for="password">Пароль:</label>
+    <input
+            type="password"
+            id="password"
+            name="pass"
+            placeholder="Введите пароль"
+            required>
+  </div>
+
+
+  <button type="submit">Войти</button>
+  <br>
+  <div>{{.User}}, {{.Err}}</div>
+
+</form>
+
+</body>
+</html>

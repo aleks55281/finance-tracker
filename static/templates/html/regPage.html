@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RegisterPage</title>
+</head>
+<body>
+<div>регистрация</div>
+<form method="POST" action="/regcompleted" id="loginForm">
+    <div>
+        <label for="nickname">Введите ваш ник:</label><br>
+        <input type="text" id="nickname" name="login">
+    </div>
+    <div><label for="email">Email:</label>
+    <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="your@email.com"
+            required>
+    </div>
+
+
+
+  <div><label for="password">Пароль:</label>
+      <input
+              type="password"
+              id="password"
+              name="pass"
+              placeholder="Введите пароль"
+              required>
+  </div>
+
+
+    <button type="submit">Заргеистрироваться</button>
+    <br>
+    <div>{{.User}}, {{.Err}}</div>
+
+</form>
+
+</body>
+</html>
